@@ -51,7 +51,7 @@ Busco oportunidades para contribuir com projetos de tecnologia e dados, aplicand
   <img src="https://img.shields.io/badge/Databricks-FF3621?style=for-the-badge&logo=databricks&logoColor=white" alt="Databricks"/>
 </p>
 
-###  Web Full-Stack
+###  Desenvolvimento Web
 
 <p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
